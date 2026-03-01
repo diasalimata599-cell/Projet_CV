@@ -1,0 +1,21 @@
+.homeContainer { padding: 2.5rem 1rem; }
+
+.hero {
+  display: flex;
+  gap: 2rem;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.profileWrap { border-radius: 9999px; overflow: hidden; box-shadow: 0 8px 30px rgba(2,6,23,0.7); }
+
+.profile { border-radius: 9999px; }
+
+.intro h1 { margin: 0 0 0.5rem 0; font-size: 2rem; }
+
+.intro span { color: var(--accent); }
+
+.small { color: var(--muted); margin-top: 0.5rem; }
+
+.cta { margin-top: 2rem; text-align: center; }

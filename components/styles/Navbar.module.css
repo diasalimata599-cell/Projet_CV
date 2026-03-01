@@ -1,0 +1,19 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: rgba(255,255,255,0.02);
+  backdrop-filter: blur(6px);
+}
+
+.brand a { font-weight: 700; font-size: 1.15rem; text-decoration: none; color: var(--text); }
+
+.links {
+  display: flex;
+  gap: 1rem;
+}
+
+.links a { text-decoration: none; color: var(--muted); }
+
+.links a:hover { color: var(--accent); }
